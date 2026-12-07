@@ -1,0 +1,20 @@
+{
+  "name": "awscurl",
+  "package": "awscurl",
+  "version": "1.0.0",
+  "title": "مكتبة awscurl — مكتبة awscurl للغة APL للغة APL",
+  "description": "مكتبة awscurl للغة APL. كلمات عربية للغة APL تلف حزمة awscurl.",
+  "entry": "awscurl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "awscurl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "awscurl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-awscurl"
+}
