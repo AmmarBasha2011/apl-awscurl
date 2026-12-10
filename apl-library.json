@@ -3,7 +3,7 @@
  "package": "awscurl",
  "version": "1.0.0",
  "title": "مكتبة awscurl للغة APL",
- "description": "مكتبة awscurl للغة APL. كلمات عربية للغة APL تلف حزمة awscurl.",
+ "description": "أداة شبيهة بـ curl توقّع طلبات AWS بأسماء عربية: ترميز الروابط وتحليل البيانات وإزالة المنفذ الافتراضي.",
  "entry": "awscurl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
